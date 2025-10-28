@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Course Registration Form</h1>
+    <form style="width:300px">
+        <fieldset style="width:350px">
+            <legend>Personal Details</legend>
+            <table>
+                <tr>
+                    <td><label for="firstname">First Name</label></td>
+                    <td><input type="text" placeholder="ex:susmitha" required></td>
+                </tr>
+                <tr>
+                    <td><label for="surname">Surname</label></td>
+                    <td><input type="text" placeholder="ex:J" required></td>
+                </tr>
+                <tr>
+                    <td><label for="mobile num">Mobile Number</label></td>
+                    <td><input type="tel" placeholder="+91 8203483800" required></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email</label></td>
+                    <td><input type="email" placeholder="ex:susmi@gmail.com" required></td>
+                </tr>
+                <tr>
+                    <td><label for="password">Password</label></td>
+                    <td><input type="password" placeholder="min 5 characters" required></td>
+                </tr>
+                <tr>
+                    <td><label for="cpassword">Confirm Password</label></td>
+                    <td><input type="password" placeholder="min 5 characters"></td>
+                </tr>
+                <tr>
+                    <td><label for="dob">DOB</label></td>
+                    <td><input type="date" required></td>
+                </tr>
+                <tr>
+                    <td><label for="gender">Gender</label></td>
+                    <td><input name="gender" type="radio" value="Male">
+                        <label>Male</label>
+            
+                        <input name="gender" type="radio" value="Female">
+                        <label>Female</label>
+            
+                        <input name="gender" type="radio" value="Custom">
+                        <label>Custom</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="country">Select Country</label></td>
+                    <td><select name="" id="">
+                            <option value="">--select country--</option>
+                            <option value="India">India</option>
+                            <option value="USA">USA</option>
+                            <option value="UK">UK</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="upload pic">Upload Picture</label></td>
+                    <td><input type="file"></td>
+                </tr>
+            </table>
+        </fieldset>
+         <button type="reset">Reset</button>
+        <fieldset style="width:350px">
+            <legend>Course Details</legend>
+            <label for="select course">Select Course</label><br>
+            <select name="" id="">
+                <option value="select course">--Select Course--</option>
+                <option value="Python Full Stack">Python Full Stack</option>
+                <option value="Java full stack">Java Full Stack</option>
+                <option value="mern stack">MERN Stack</option>
+                <option value="python for data sceince">Python for DataScience</option>
+            </select><br>
+            <label for="delivery mode">Delivery Mode</label>
+            <input name="delivery mode" type="radio" value="Offline">
+            <label for="offline">Offline</label>
+            <input name="delivery mode" type="radio" value="Online">
+            <label for="online">Online</label><br>
+            <label for="comments">Comments</label><br>
+            <textarea name="" id="" rows="5" cols="40"></textarea>
+        </fieldset>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
